@@ -1,31 +1,31 @@
 {
-  "checked_at": "2026-12-26T09:58:03+00:00",
+  "checked_at": "2026-12-27T10:16:40+00:00",
   "results": [
     {
       "name": "pscly.cn",
       "url": "https://pscly.cn",
-      "checked_at": "2026-12-26T09:58:00+00:00",
+      "checked_at": "2026-12-27T10:16:38+00:00",
       "ok": true,
       "status": 200,
-      "latency_ms": 1174,
+      "latency_ms": 1129,
       "detail": "HTTP 200, 2048B"
     },
     {
       "name": "sub.pscly.cc",
       "url": "https://sub.pscly.cc",
-      "checked_at": "2026-12-26T09:58:01+00:00",
+      "checked_at": "2026-12-27T10:16:39+00:00",
       "ok": true,
       "status": 200,
-      "latency_ms": 986,
+      "latency_ms": 864,
       "detail": "HTTP 200, 2048B"
     },
     {
       "name": "qqhfqz1.pscly.cc",
       "url": "https://qqhfqz1.pscly.cc",
-      "checked_at": "2026-12-26T09:58:02+00:00",
+      "checked_at": "2026-12-27T10:16:40+00:00",
       "ok": true,
       "status": 200,
-      "latency_ms": 795,
+      "latency_ms": 623,
       "detail": "HTTP 200, 2048B"
     }
   ]
